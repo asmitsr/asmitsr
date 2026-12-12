@@ -2,7 +2,7 @@
 
 <p><em>Every fish is one of my repositories; the big ones have the most stars.</em></p>
 
-<p align="center"><img src="assets/tank-keeper.svg?v=6" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 6 followers, 13 repositories, 14 stars" /></p>
+<p align="center"><img src="assets/tank-keeper.svg?v=7" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 7 followers, 13 repositories, 14 stars" /></p>
 
 <p align="center"><a href="https://asmitsr.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/asmit-sarkar-4028bb449/">LinkedIn</a> · <a href="mailto:asmitsr.official@gmail.com">asmitsr.official@gmail.com</a></p>
 
@@ -14,4 +14,4 @@
 
 <p align="center"><img src="assets/water-chemistry.svg?v=4" alt="Water Chemistry — Kotlin 47%, HTML 38%, Go 8%, TypeScript 3%, JavaScript 2%" /></p>
 
-<p align="center"><img src="assets/tide-chart.svg?v=17" alt="Tide Chart — 43-day streak, 971 contributions in 2026" /></p>
+<p align="center"><img src="assets/tide-chart.svg?v=18" alt="Tide Chart — 44-day streak, 977 contributions in 2026" /></p>
