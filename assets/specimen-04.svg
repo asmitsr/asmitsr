@@ -3,13 +3,13 @@
 <rect x="0.5" y="0.5" width="349" height="204" rx="14" fill="url(#card)" stroke="#1d4e6e"/><rect x="0.5" y="0.5" width="349" height="204" rx="14" fill="url(#cardGlow)"/>
 <text x="24" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5" fill="#88c0d0">SPECIMEN 04</text>
 <rect x="24" y="48" width="42" height="3" rx="1" fill="#38bdf8"/>
-<g transform="translate(296,38) scale(1.35)"><polygon points="-16,0 -29,-11 -29,11" fill="#795cad"/><polygon points="-8,-7 6,-18 18,-7" fill="#795cad"/><ellipse rx="16" ry="9" fill="#b388ff"/><ellipse cx="-2.56" cy="4.05" rx="8.96" ry="3.78" fill="#ffffff" opacity="0.18"/><circle cx="8.96" cy="-2.25" r="3.2" fill="#ffffff"/><circle cx="9.76" cy="-2.25" r="1.6" fill="#10202f"/></g>
+<g transform="translate(296,38) scale(1.35)"><polygon points="-16,0 -29,-11 -29,11" fill="#4170aa"/><polygon points="-8,-7 6,-18 18,-7" fill="#4170aa"/><ellipse rx="16" ry="9" fill="#60A5FA"/><ellipse cx="-2.56" cy="4.05" rx="8.96" ry="3.78" fill="#ffffff" opacity="0.18"/><circle cx="8.96" cy="-2.25" r="3.2" fill="#ffffff"/><circle cx="9.76" cy="-2.25" r="1.6" fill="#10202f"/></g>
 <text x="24" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#eceff4">OpenGuard</text>
 <text x="24" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.5" fill="#a7b2c2">Free, open-source device tracking</text><text x="24" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.5" fill="#a7b2c2">for your own Android phones</text>
-<polygon points="32.0,168.6 34.3,174.8 41.0,175.1 35.8,179.2 37.5,185.7 32.0,181.9 26.5,185.7 28.2,179.2 23.0,175.1 29.7,174.8" fill="#ffc93c"/>
+<polygon points="32.0,169.0 34.2,175.0 40.6,175.2 35.5,179.1 37.3,185.3 32.0,181.7 26.7,185.3 28.5,179.1 23.4,175.2 29.8,175.0" fill="#ffc93c"/>
 <text x="46" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#eceff4">1</text>
-<g transform="translate(78,178) scale(1.45) translate(-72,-128)" stroke="#a7b2c2" stroke-width="1.4" fill="#a7b2c2"><circle cx="72" cy="123" r="1.9"/><circle cx="67.5" cy="184" r="1.9"/><circle cx="76.5" cy="184" r="1.9"/><line x1="72" y1="125" x2="67.5" y2="130"/><line x1="72" y1="125" x2="76.5" y2="130"/></g>
-<text x="88" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#eceff4">0</text>
-<circle cx="118" cy="178" r="7" fill="#a97bff"/>
-<text x="132" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a7b2c2">Kotlin</text>
+<g transform="translate(78,178) scale(1.45)"><g stroke="#a7b2c2" stroke-width="1.4" fill="#a7b2c2"><circle cx="0" cy="-5" r="1.9"/><circle cx="-4.5" cy="4" r="1.9"/><circle cx="4.5" cy="4" r="1.9"/><line x1="0" y1="-3" x2="-4.5" y2="2"/><line x1="0" y1="-3" x2="4.5" y2="2"/></g></g>
+<text x="92" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#eceff4">0</text>
+<circle cx="122" cy="178" r="7" fill="#a97bff"/>
+<text x="136" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a7b2c2">Kotlin</text>
 </svg>
