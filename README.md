@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/aquarium.svg?v=6" alt="Aquarium" /></p>
+<p align="center"><img src="assets/aquarium.svg?v=7" alt="Aquarium" /></p>
 
 <p align="center"><img src="assets/tank-keeper.svg?v=8" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 7 followers, 13 repositories, 14 stars" /></p>
 
