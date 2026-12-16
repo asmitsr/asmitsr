@@ -12,6 +12,6 @@
 
 <p align="center"><a href="https://ielts-60-day-app.pages.dev"><img src="assets/specimen-05.svg?v=1" width="49%" alt="Specimen 05 — IELTS 60-Day App" /></a></p>
 
-<p align="center"><img src="assets/water-chemistry.svg?v=4" alt="Water Chemistry — Kotlin 47%, HTML 38%, Go 8%, TypeScript 3%, JavaScript 2%" /></p>
+<p align="center"><img src="assets/water-chemistry.svg?v=5" alt="Water Chemistry — Kotlin 47%, HTML 37%, Go 9%, TypeScript 3%, JavaScript 2%" /></p>
 
-<p align="center"><img src="assets/tide-chart.svg?v=20" alt="Tide Chart — 47-day streak, 1005 contributions in 2026" /></p>
+<p align="center"><img src="assets/tide-chart.svg?v=21" alt="Tide Chart — 48-day streak, 1016 contributions in 2026" /></p>
