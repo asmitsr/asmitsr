@@ -10,4 +10,4 @@
 
 <p align="center"><img src="assets/water-chemistry.svg?v=7" alt="Water Chemistry — Kotlin 47%, HTML 37%, Go 9%, TypeScript 3%, JavaScript 2%" /></p>
 
-<p align="center"><img src="assets/tide-chart.svg?v=24" alt="Tide Chart — 49-day streak, 1033 contributions in 2026" /></p>
+<p align="center"><img src="assets/tide-chart.svg?v=25" alt="Tide Chart — 50-day streak, 1038 contributions in 2026" /></p>
