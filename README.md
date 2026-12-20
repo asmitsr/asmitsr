@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/aquarium.svg?v=7" alt="Aquarium" /></p>
+<p align="center"><img src="assets/aquarium.svg?v=8" alt="Aquarium" /></p>
 
-<p align="center"><img src="assets/tank-keeper.svg?v=9" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 7 followers, 13 repositories, 14 stars" /></p>
+<p align="center"><img src="assets/tank-keeper.svg?v=10" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 7 followers, 13 repositories, 13 stars" /></p>
 
-<p align="center"><a href="https://github.com/asmitsr/DoremanAI"><img src="assets/specimen-01.svg?v=3" width="49%" alt="Specimen 01 — DoremanAI" /></a> <a href="https://github.com/asmitsr/asmit-mcp-server"><img src="assets/specimen-02.svg?v=3" width="49%" alt="Specimen 02 — asmit-mcp-server" /></a></p>
+<p align="center"><a href="https://github.com/asmitsr/DoremanAI"><img src="assets/specimen-01.svg?v=4" width="49%" alt="Specimen 01 — DoremanAI" /></a> <a href="https://github.com/asmitsr/asmit-mcp-server"><img src="assets/specimen-02.svg?v=3" width="49%" alt="Specimen 02 — asmit-mcp-server" /></a></p>
 
 <p align="center"><a href="https://anonchatbd.pages.dev"><img src="assets/specimen-03.svg?v=3" width="49%" alt="Specimen 03 — AnonChat" /></a> <a href="https://github.com/asmitsr/openguard"><img src="assets/specimen-04.svg?v=3" width="49%" alt="Specimen 04 — OpenGuard" /></a></p>
 
@@ -10,4 +10,4 @@
 
 <p align="center"><img src="assets/water-chemistry.svg?v=7" alt="Water Chemistry — Kotlin 47%, HTML 37%, Go 9%, TypeScript 3%, JavaScript 2%" /></p>
 
-<p align="center"><img src="assets/tide-chart.svg?v=26" alt="Tide Chart — 51-day streak, 1052 contributions in 2026" /></p>
+<p align="center"><img src="assets/tide-chart.svg?v=27" alt="Tide Chart — 52-day streak, 1059 contributions in 2026" /></p>

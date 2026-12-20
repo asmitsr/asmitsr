@@ -7,7 +7,7 @@
 <text x="24" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#eceff4">DoremanAI</text>
 <text x="24" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.5" fill="#a7b2c2">Android voice-controlled personal</text><text x="24" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17.5" fill="#a7b2c2">assistant (Kotlin, single AI gateway)</text>
 <polygon points="32.0,169.0 34.2,175.0 40.6,175.2 35.5,179.1 37.3,185.3 32.0,181.7 26.7,185.3 28.5,179.1 23.4,175.2 29.8,175.0" fill="#ffc93c"/>
-<text x="46" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#eceff4">2</text>
+<text x="46" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#eceff4">1</text>
 <g transform="translate(78,178) scale(1.45)"><g stroke="#a7b2c2" stroke-width="1.4" fill="#a7b2c2"><circle cx="0" cy="-5" r="1.9"/><circle cx="-4.5" cy="4" r="1.9"/><circle cx="4.5" cy="4" r="1.9"/><line x1="0" y1="-3" x2="-4.5" y2="2"/><line x1="0" y1="-3" x2="4.5" y2="2"/></g></g>
 <text x="92" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#eceff4">0</text>
 <circle cx="122" cy="178" r="7" fill="#a97bff"/>
