@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/aquarium.svg?v=8" alt="Aquarium" /></p>
+<p align="center"><img src="assets/aquarium.svg?v=9" alt="Aquarium" /></p>
 
-<p align="center"><img src="assets/tank-keeper.svg?v=10" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 7 followers, 13 repositories, 13 stars" /></p>
+<p align="center"><img src="assets/tank-keeper.svg?v=11" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 7 followers, 19 repositories, 13 stars" /></p>
 
 <p align="center"><a href="https://github.com/asmitsr/DoremanAI"><img src="assets/specimen-01.svg?v=4" width="49%" alt="Specimen 01 — DoremanAI" /></a> <a href="https://github.com/asmitsr/asmit-mcp-server"><img src="assets/specimen-02.svg?v=3" width="49%" alt="Specimen 02 — asmit-mcp-server" /></a></p>
 
@@ -10,4 +10,4 @@
 
 <p align="center"><img src="assets/water-chemistry.svg?v=7" alt="Water Chemistry — Kotlin 47%, HTML 37%, Go 9%, TypeScript 3%, JavaScript 2%" /></p>
 
-<p align="center"><img src="assets/tide-chart.svg?v=29" alt="Tide Chart — 54-day streak, 1063 contributions in 2026" /></p>
+<p align="center"><img src="assets/tide-chart.svg?v=30" alt="Tide Chart — 55-day streak, 1151 contributions in 2026" /></p>
