@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img">
+<defs><linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e2f4d"/><stop offset="1" stop-color="#061726"/></linearGradient><radialGradient id="cardGlow" cx="0.15" cy="0" r="0.9"><stop offset="0" stop-color="#88c0d0" stop-opacity="0.10"/><stop offset="1" stop-color="#88c0d0" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="719" height="419" rx="14" fill="url(#card)" stroke="#1d4e6e"/><rect x="0.5" y="0.5" width="719" height="419" rx="14" fill="url(#cardGlow)"/>
+<text x="28" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5" fill="#88c0d0">CERTIFICATIONS</text>
+<text x="692" y="40" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#4cc2ff">View all &#8594;</text>
+<circle cx="34" cy="77" r="5" fill="#4cc2ff"/><text x="52" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#eceff4"><tspan font-weight="600">Cisco Networking Academy</tspan><tspan fill="#a7b2c2"> — Introduction to Cybersecurity · Network Defense</tspan></text>
+<line x1="52" y1="96" x2="692" y2="96" stroke="#1d4e6e" stroke-opacity="0.45"/>
+<circle cx="34" cy="115" r="5" fill="#4cc2ff"/><text x="52" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#eceff4"><tspan font-weight="600">HP LIFE</tspan><tspan fill="#a7b2c2"> — Introduction to Cybersecurity Awareness · Business Email</tspan></text>
+<line x1="52" y1="134" x2="692" y2="134" stroke="#1d4e6e" stroke-opacity="0.45"/>
+<circle cx="34" cy="153" r="5" fill="#4cc2ff"/><text x="52" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#eceff4"><tspan font-weight="600">Neo4j GraphAcademy</tspan><tspan fill="#a7b2c2"> — Neo4j &amp; Generative AI Certification</tspan></text>
+<line x1="52" y1="172" x2="692" y2="172" stroke="#1d4e6e" stroke-opacity="0.45"/>
+<circle cx="34" cy="191" r="5" fill="#4cc2ff"/><text x="52" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#eceff4"><tspan font-weight="600">IBM / Cognitive Class</tspan><tspan fill="#a7b2c2"> — SQL and Relational Databases 101</tspan></text>
+<line x1="52" y1="210" x2="692" y2="210" stroke="#1d4e6e" stroke-opacity="0.45"/>
+<circle cx="34" cy="229" r="5" fill="#4cc2ff"/><text x="52" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#eceff4"><tspan font-weight="600">Deloitte (Forage)</tspan><tspan fill="#a7b2c2"> — Data Analytics · Technology Job Simulations</tspan></text>
+<line x1="52" y1="248" x2="692" y2="248" stroke="#1d4e6e" stroke-opacity="0.45"/>
+<circle cx="34" cy="267" r="5" fill="#4cc2ff"/><text x="52" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#eceff4"><tspan font-weight="600">AWS Training &amp; Certification</tspan><tspan fill="#a7b2c2"> — Foundations of Prompt Engineering</tspan></text>
+<line x1="52" y1="286" x2="692" y2="286" stroke="#1d4e6e" stroke-opacity="0.45"/>
+<circle cx="34" cy="305" r="5" fill="#4cc2ff"/><text x="52" y="310" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#eceff4"><tspan font-weight="600">HubSpot Academy</tspan><tspan fill="#a7b2c2"> — Digital Marketing Certified</tspan></text>
+<line x1="52" y1="324" x2="692" y2="324" stroke="#1d4e6e" stroke-opacity="0.45"/>
+<circle cx="34" cy="343" r="5" fill="#4cc2ff"/><text x="52" y="348" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#eceff4"><tspan font-weight="600">Siemens Mobility (Forage)</tspan><tspan fill="#a7b2c2"> — Operations Industrial Engineer Job Simulation</tspan></text>
+</svg>
