@@ -1,6 +1,6 @@
-<p align="center"><img width="100%" src="assets/aquarium.svg?v=12" alt="Aquarium" /></p>
+<p align="center"><img width="100%" src="assets/aquarium.svg?v=13" alt="Aquarium" /></p>
 
-<p align="center"><img width="100%" src="assets/tank-keeper.svg?v=15" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 7 followers, 32 repositories, 23 stars" /></p>
+<p align="center"><img width="100%" src="assets/tank-keeper.svg?v=16" alt="Tank Keeper — Asmit Sarkar, Aspiring Developer, Chattogram, Bangladesh, 7 followers, 35 repositories, 23 stars" /></p>
 
 <p align="center"><img width="100%" src="assets/specimen-pair-12.svg?v=1" alt="Specimen 01 — DoremanAI, Specimen 02 — asmit-mcp-server" /></p>
 
@@ -10,6 +10,6 @@
 
 <p align="center"><img width="100%" src="assets/water-chemistry.svg?v=8" alt="Water Chemistry — Kotlin 46%, HTML 39%, Go 8%, JavaScript 3%, TypeScript 2%" /></p>
 
-<p align="center"><img width="100%" src="assets/tide-chart.svg?v=34" alt="Tide Chart — 59-day streak, 1284 contributions in 2026" /></p>
+<p align="center"><img width="100%" src="assets/tide-chart.svg?v=35" alt="Tide Chart — 60-day streak, 1298 contributions in 2026" /></p>
 
 <p align="center"><a href="https://asmitsr.vercel.app/certificates.html"><img width="100%" src="assets/achievements.svg?v=1" alt="Certifications — Cisco Networking Academy, HP LIFE, Neo4j GraphAcademy, IBM / Cognitive Class, Deloitte (Forage), AWS Training &amp; Certification, HubSpot Academy, Siemens Mobility (Forage). View all certificates" /></a></p>
