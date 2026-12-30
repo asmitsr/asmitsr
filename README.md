@@ -8,8 +8,8 @@
 
 <p align="center"><img width="100%" src="assets/specimen-pair-56.svg?v=1" alt="Specimen 05 — IELTS 60-Day App, Specimen 06 — IDM" /></p>
 
-<p align="center"><img width="100%" src="assets/water-chemistry.svg?v=8" alt="Water Chemistry — Kotlin 46%, HTML 39%, Go 8%, JavaScript 3%, TypeScript 2%" /></p>
+<p align="center"><img width="100%" src="assets/water-chemistry.svg?v=9" alt="Water Chemistry — Kotlin 46%, HTML 38%, Go 8%, JavaScript 3%, TypeScript 2%" /></p>
 
-<p align="center"><img width="100%" src="assets/tide-chart.svg?v=36" alt="Tide Chart — 61-day streak, 1321 contributions in 2026" /></p>
+<p align="center"><img width="100%" src="assets/tide-chart.svg?v=37" alt="Tide Chart — 62-day streak, 1323 contributions in 2026" /></p>
 
 <p align="center"><a href="https://asmitsr.vercel.app/certificates.html"><img width="100%" src="assets/achievements.svg?v=1" alt="Certifications — Cisco Networking Academy, HP LIFE, Neo4j GraphAcademy, IBM / Cognitive Class, Deloitte (Forage), AWS Training &amp; Certification, HubSpot Academy, Siemens Mobility (Forage). View all certificates" /></a></p>
