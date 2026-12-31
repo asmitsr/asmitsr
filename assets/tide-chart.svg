@@ -117,10 +117,10 @@
 <rect x="210" y="84" width="11" height="11" rx="2" fill="#0891b2"><title>2026-10-24: 24 contributions</title></rect>
 <rect x="224" y="0" width="11" height="11" rx="2" fill="#155e75"><title>2026-10-25: 15 contributions</title></rect>
 <rect x="224" y="14" width="11" height="11" rx="2" fill="#155e75"><title>2026-10-26: 5 contributions</title></rect>
-<rect x="224" y="28" width="11" height="11" rx="2" fill="#0891b2"><title>2026-10-27: 22 contributions</title></rect>
+<rect x="224" y="28" width="11" height="11" rx="2" fill="#155e75"><title>2026-10-27: 22 contributions</title></rect>
 <rect x="224" y="42" width="11" height="11" rx="2" fill="#155e75"><title>2026-10-28: 2 contributions</title></rect>
 <rect x="224" y="56" width="11" height="11" rx="2" fill="#14324a"><title>2026-10-29: 0 contributions</title></rect>
-<rect x="224" y="70" width="11" height="11" rx="2" fill="#22d3ee"><title>2026-10-30: 47 contributions</title></rect>
+<rect x="224" y="70" width="11" height="11" rx="2" fill="#0891b2"><title>2026-10-30: 47 contributions</title></rect>
 <rect x="224" y="84" width="11" height="11" rx="2" fill="#155e75"><title>2026-10-31: 2 contributions</title></rect>
 <rect x="238" y="0" width="11" height="11" rx="2" fill="#0891b2"><title>2026-11-01: 37 contributions</title></rect>
 <rect x="238" y="14" width="11" height="11" rx="2" fill="#67e8f9"><title>2026-11-02: 93 contributions</title></rect>
@@ -182,10 +182,10 @@
 <rect x="350" y="14" width="11" height="11" rx="2" fill="#155e75"><title>2026-12-28: 14 contributions</title></rect>
 <rect x="350" y="28" width="11" height="11" rx="2" fill="#155e75"><title>2026-12-29: 23 contributions</title></rect>
 <rect x="350" y="42" width="11" height="11" rx="2" fill="#155e75"><title>2026-12-30: 2 contributions</title></rect>
-<rect x="350" y="56" width="11" height="11" rx="2" fill="#14324a"><title>2026-12-31: 0 contributions</title></rect>
+<rect x="350" y="56" width="11" height="11" rx="2" fill="#155e75"><title>2026-12-31: 7 contributions</title></rect>
 <rect x="350" y="70" width="11" height="11" rx="2" fill="#14324a"><title>2027-01-01: 0 contributions</title></rect>
 <rect x="350" y="84" width="11" height="11" rx="2" fill="#14324a"><title>2027-01-02: 0 contributions</title></rect>
 </g>
 <line x1="452" y1="46" x2="452" y2="220" stroke="#1d4e6e" stroke-width="1" opacity="0.6"/>
-<text x="478" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1.5" fill="#88c0d0">DAYS SWIMMING</text><text x="478" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#eceff4">62 days</text><text x="478" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1.5" fill="#88c0d0">LONGEST SWIM</text><text x="478" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#eceff4">62 days</text><text x="478" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1.5" fill="#88c0d0">BUBBLES THIS YEAR</text><text x="478" y="228" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#eceff4">1323</text>
+<text x="478" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1.5" fill="#88c0d0">DAYS SWIMMING</text><text x="478" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#eceff4">63 days</text><text x="478" y="126" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1.5" fill="#88c0d0">LONGEST SWIM</text><text x="478" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#eceff4">63 days</text><text x="478" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1.5" fill="#88c0d0">BUBBLES THIS YEAR</text><text x="478" y="228" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#eceff4">1330</text>
 </svg>
